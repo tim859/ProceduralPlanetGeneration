@@ -7,8 +7,7 @@ Techniques/algorithms used include perlin noise, simplex noise, fractal brownian
 Instructions to use: The project should be ready to use as is, simply clone the repo, open the folder from unity hub and there should already be a planet gameobject with the Earth shape and colour settings attached to it, all that needs to be done is press "generate planet" on the planet to apply the settings. To create a new planet, create an empty gameobject, attach the Planet script to it and either randomly generate new settings or create them yourself. As for the procedural geometry settings, the best way to figure out how to use them is to simply tinker around with different noise layers, and their parameters (strength, layers, base roughness, roughness, persistence). They all modify the way the algorithm generates the planet slightly differently.
 
 Example of the Earth-like planet with different shape settings applied:
-
-<img width="504" height="492" alt="pic 1" src="https://github.com/user-attachments/assets/5fe5ee69-6867-4c6e-ba90-352c839c403a" />
-<img width="718" height="714" alt="pic 2" src="https://github.com/user-attachments/assets/8c902880-211d-4e78-bf97-fdc61c1e79d6" />
-<img width="806" height="701" alt="pic 3" src="https://github.com/user-attachments/assets/6b660d6e-a65f-4648-909c-a30fcdd00fc3" />
-<img width="649" height="668" alt="pic 4" src="https://github.com/user-attachments/assets/e1eb8cfe-8312-49d4-8909-341a7b9db4fb" />
+<img width="504" height="492" alt="pic 1" src="https://github.com/user-attachments/assets/1e73a5d5-02c5-406d-a346-d2d5c8d64051" />
+<img width="718" height="714" alt="pic 2" src="https://github.com/user-attachments/assets/08719d9d-e63a-4e8b-875e-5294dd5214fa" />
+<img width="806" height="701" alt="pic 3" src="https://github.com/user-attachments/assets/ff2b73db-1d94-4e5b-995c-caba4556712e" />
+<img width="649" height="668" alt="pic 4" src="https://github.com/user-attachments/assets/d5c7e545-072c-4427-a508-55f06e61d406" />
